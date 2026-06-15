@@ -1,4 +1,4 @@
-function tensaoCircuito(rl, exibirMenu) {
+export function tensaoCircuito(rl, exibirMenu) {
     console.clear()
     console.log("========================================================================");
     console.log("--------BEM VINDO A CALCULADORA DE TENSÃO DE UM CIRCUITO ELÉTRICO-------");
@@ -20,5 +20,3 @@ function tensaoCircuito(rl, exibirMenu) {
         })
     })
 }
-
-export default tensaoCircuito;

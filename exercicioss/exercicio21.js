@@ -1,4 +1,4 @@
-function exibirIgual(rl, exibirMenu) {
+export function exibirIgual(rl, exibirMenu) {
     console.clear();
     console.log("=========================================")
     console.log("----------VERIFICAR SE OS NÚMEROS SÃO IGUAIS OU MAIOR QUE O OUTRO----------")
@@ -22,5 +22,3 @@ function exibirIgual(rl, exibirMenu) {
         })
     })
 }
-
-export default exibirIgual;

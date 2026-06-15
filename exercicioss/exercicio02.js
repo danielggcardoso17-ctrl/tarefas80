@@ -1,4 +1,4 @@
-function areaDoQuadrado (rl, exibirMenu) {
+export function areaDoQuadrado (rl, exibirMenu) {
     console.clear();
     console.log("============================================================")
     console.log("--------BEM VINDO A CALCULADORA DA ÁREA DO QUADRADO-------")
@@ -19,5 +19,3 @@ function areaDoQuadrado (rl, exibirMenu) {
     })
 
 }
-
-export default areaDoQuadrado;

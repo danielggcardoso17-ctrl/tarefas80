@@ -1,4 +1,4 @@
-function velocidade(rl, exibirMenu) {
+export function velocidade(rl, exibirMenu) {
     console.clear()
     console.log("===============================================================")
     console.log("----------BEM VINDO A CALCULADORA DE VELOCIDADE FINAL----------")
@@ -24,5 +24,3 @@ function velocidade(rl, exibirMenu) {
         })
     })
 }
-
-export default velocidade;

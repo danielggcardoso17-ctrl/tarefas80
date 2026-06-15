@@ -1,4 +1,4 @@
-function exibirMenorValor(rl, exibirMenu) {
+export function exibirMenorValor(rl, exibirMenu) {
     console.clear();
     console.log("=========================================")
     console.log("----------QUAL É O MAIOR VALOR?----------")
@@ -22,5 +22,3 @@ function exibirMenorValor(rl, exibirMenu) {
         })
     })
 }
-
-export default exibirMenorValor;

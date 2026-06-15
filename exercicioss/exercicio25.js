@@ -1,4 +1,4 @@
-function pesoAltura(rl, exibirMenu) {
+export function pesoAltura(rl, exibirMenu) {
     console.clear();
     console.log("================================================")
     console.log("----------DESCUBRA SE SEU PESO É IDEAL----------")
@@ -23,5 +23,3 @@ function pesoAltura(rl, exibirMenu) {
         })
     })
 }
-
-export default pesoAltura;

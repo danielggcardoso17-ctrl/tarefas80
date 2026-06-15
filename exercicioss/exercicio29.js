@@ -1,4 +1,4 @@
-function velocidadee(rl, exibirMenu) {
+export function velocidadee(rl, exibirMenu) {
     console.clear();
     console.log("=========================================")
     console.log("----------EXIBIR SUA VELOCIDADE----------")
@@ -28,5 +28,3 @@ function velocidadee(rl, exibirMenu) {
         })
     })
 }
-
-export default velocidadee

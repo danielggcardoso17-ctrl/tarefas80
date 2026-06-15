@@ -1,4 +1,4 @@
-function mediaGeometrica(rl, exibirMenu) {
+export function mediaGeometrica(rl, exibirMenu) {
     console.clear()
     console.log("==========================================================================");
     console.log("--------BEM VINDO A CALCULADORA DE MÉDIA GEOMÉTRICA DE DOIS VALORES-------");
@@ -17,5 +17,3 @@ function mediaGeometrica(rl, exibirMenu) {
         })
     })
 }
-
-export default mediaGeometrica;

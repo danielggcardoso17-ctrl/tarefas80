@@ -1,4 +1,4 @@
-function apenasPositivo(rl, exibirMenu) {
+export function apenasPositivo(rl, exibirMenu) {
     console.clear();
     console.log("=============================================================")
     console.log("----------APENAS VALORES POSITVIOS SÃO ACEITOS AQUI----------")
@@ -15,5 +15,3 @@ function apenasPositivo(rl, exibirMenu) {
         }
     })
 }
-
-export default apenasPositivo;

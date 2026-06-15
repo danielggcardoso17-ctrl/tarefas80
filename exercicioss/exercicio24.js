@@ -1,4 +1,4 @@
-function exibir(rl, exibirMenu) {
+export function exibir(rl, exibirMenu) {
     console.clear();
     console.log("===============================================")
     console.log("----------MAIOR VALOR ENTRE 3 NÚMEROS----------")
@@ -35,5 +35,3 @@ function exibir(rl, exibirMenu) {
         })
     })
 }
-
-export default exibir;

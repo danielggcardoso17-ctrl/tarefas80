@@ -1,6 +1,6 @@
 const pergunta = (rl, texto) => new Promise((resolve) => rl.question(texto, resolve));
 
-async function ex33(rl, exibirMenu) {
+export async function ex33(rl, exibirMenu) {
     console.clear();
     console.log("=========================================")
     console.log("--------VALIDAÇÃO DE DOIS VALORES--------")
@@ -18,5 +18,3 @@ async function ex33(rl, exibirMenu) {
     await pergunta(rl, "Pressione ENTER para voltar ao menu...");
     exibirMenu();
 }
-
-export default ex33;

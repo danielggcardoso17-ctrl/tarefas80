@@ -1,4 +1,4 @@
-function areaCirculo(rl, exibirMenu) {
+export function areaCirculo(rl, exibirMenu) {
     console.clear()
     console.log("=================================================================")
     console.log("----------BEM VINDO A CALCULADORA DE AREA DE UM CIRCULO----------")
@@ -18,5 +18,3 @@ function areaCirculo(rl, exibirMenu) {
         })
     })
 }
-
-export default areaCirculo;

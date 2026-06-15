@@ -1,4 +1,4 @@
-function MediaDoAluno(rl, exibirMenu) {
+export function MediaDoAluno(rl, exibirMenu) {
     console.clear();
     console.log("====================================")
     console.log("----------EXIBIR SUA MÉDIA----------")
@@ -22,4 +22,3 @@ function MediaDoAluno(rl, exibirMenu) {
         })
     })
 }
-export default MediaDoAluno;

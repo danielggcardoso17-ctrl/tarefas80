@@ -1,6 +1,6 @@
 const pergunta = (rl, texto) => new Promise((resolve) => rl.question(texto, resolve));
 
-async function ex34(rl, exibirMenu) {
+export async function ex34(rl, exibirMenu) {
     console.clear();
     console.log("===========================================")
     console.log("-----------VALIDAÇÃO DE GÊNERO-------------")
@@ -17,5 +17,3 @@ async function ex34(rl, exibirMenu) {
     await pergunta(rl, "Pressione ENTER para voltar ao menu...");
     exibirMenu();
 }
-
-export default ex34;

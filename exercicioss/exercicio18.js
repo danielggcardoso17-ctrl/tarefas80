@@ -1,4 +1,4 @@
-function produtos(rl, exibirMenu) {
+export function produtos(rl, exibirMenu) {
     console.clear();
     console.log("===================================================================")
     console.log("----------CALCULAR O TROCO DO PAGAMENTO DE CINCO PRODUTOS----------")
@@ -37,5 +37,3 @@ function produtos(rl, exibirMenu) {
     })
 
 }
-
-export default produtos;

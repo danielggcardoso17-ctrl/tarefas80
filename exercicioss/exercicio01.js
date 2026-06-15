@@ -1,4 +1,4 @@
-function areaRetangulo(rl, exibirMenu) {    
+export function areaRetangulo(rl, exibirMenu) {    
     console.clear();
     console.log("============================================================")
     console.log("--------BEM VINDO A CALCULADORA DE ÁREA DO RETÂNGULO--------")
@@ -25,4 +25,4 @@ function areaRetangulo(rl, exibirMenu) {
     });
 }
 
-export default areaRetangulo;
+

@@ -1,4 +1,4 @@
-function espacoLivre(rl, exibirMenu) {
+export function espacoLivre(rl, exibirMenu) {
     console.clear()
     console.log("===========================================================")
     console.log("----------CALCULADORA DE ESPAÇO LIVRE DE UM AMBIENTE QUE CONTEM UMA ESFERA DENTRO DE UM CUBO----------")
@@ -21,5 +21,3 @@ function espacoLivre(rl, exibirMenu) {
         })
     })
 }
-
-export default espacoLivre;

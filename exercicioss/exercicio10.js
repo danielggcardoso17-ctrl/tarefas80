@@ -1,4 +1,4 @@
-function celsiusToFahren(rl, exibirMenu) {
+export function celsiusToFahren(rl, exibirMenu) {
     console.clear()
     console.log("=================================================================");
     console.log("--------BEM VINDO AO CONVERSOR DE CELSIUS PARA FAHRENHEINT-------");
@@ -18,5 +18,3 @@ function celsiusToFahren(rl, exibirMenu) {
         })
     })
 }
-
-export default celsiusToFahren;

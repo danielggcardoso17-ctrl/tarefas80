@@ -1,4 +1,4 @@
-function converterDolar(rl, exibirMenu) {
+export function converterDolar(rl, exibirMenu) {
     console.clear();
     console.log("==============================================")
     console.log("----------CONVERTER DÓLAR PARA REAIS----------")
@@ -20,5 +20,3 @@ function converterDolar(rl, exibirMenu) {
         })
     })
 }
-
-export default converterDolar;

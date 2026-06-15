@@ -1,4 +1,4 @@
-function mediaAritimetica(rl, exibirMenu) {
+export function mediaAritimetica(rl, exibirMenu) {
     console.clear();
     console.log("======================================================================");
     console.log("--------BEM VINDO A CALCULADORA DE MÉDIA DE 4 VALORES QUAISQUER-------");
@@ -25,4 +25,3 @@ function mediaAritimetica(rl, exibirMenu) {
     })
 
 }
-export default mediaAritimetica;

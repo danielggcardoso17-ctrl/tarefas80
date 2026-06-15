@@ -1,4 +1,4 @@
-function VolEsfera(rl, exibirMenu) {
+export function VolEsfera(rl, exibirMenu) {
     console.clear();
     console.log("==============================================================================");
     console.log("--------BEM VINDO A CALCULADORA DO VOLUME DE UMA ESFERA------");
@@ -18,5 +18,3 @@ function VolEsfera(rl, exibirMenu) {
         });
     })
 }
-
-export default VolEsfera;

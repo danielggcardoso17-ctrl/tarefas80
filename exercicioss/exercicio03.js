@@ -1,4 +1,4 @@
-function diagonalQuadrado(rl, exibirMenu) {
+export function diagonalQuadrado(rl, exibirMenu) {
     console.clear();
     console.log("============================================================");
     console.log("--------BEM VINDO A CALCULADORA DA ÁREA DO QUADRADO ATRAVÉS DA DIAGONAL-------");
@@ -20,5 +20,3 @@ function diagonalQuadrado(rl, exibirMenu) {
         })
     });
 };
-
-export default diagonalQuadrado;

@@ -1,4 +1,4 @@
-async function ex35(rl, exibirMenu) {
+export async function ex35(rl, exibirMenu) {
     console.clear();
     console.log("=========================================")
     console.log("------------TABUADA DO 5-----------------")
@@ -12,5 +12,3 @@ async function ex35(rl, exibirMenu) {
     await pergunta(rl, "Pressione ENTER para voltar ao menu...");
     exibirMenu();
 }
-
-export default ex35;

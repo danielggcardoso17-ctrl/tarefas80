@@ -1,4 +1,4 @@
-function trianguloRetangulo(rl, exibirMenu) {
+export function trianguloRetangulo(rl, exibirMenu) {
     console.clear()
     console.log("=========================================================================")
     console.log("----------VERIFICAR SE AS MEDIDAS FORMAM UM TRIÂNGULO RETÂNGULO----------")
@@ -21,5 +21,3 @@ function trianguloRetangulo(rl, exibirMenu) {
         });
     });
 }
-
-export default trianguloRetangulo;

@@ -1,4 +1,4 @@
-function VolCone(rl, exibirMenu) {
+export function VolCone(rl, exibirMenu) {
     console.clear()
     console.log("================================================================")
     console.log("----------BEM VINDO A CALCULADORA DE VOLUME DE UM CONE----------")
@@ -21,5 +21,3 @@ function VolCone(rl, exibirMenu) {
         })
     })
 }
-
-export default VolCone;

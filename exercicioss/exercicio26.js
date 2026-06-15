@@ -1,4 +1,4 @@
-function triangulo(rl, exibirMenu) {
+export function triangulo(rl, exibirMenu) {
     console.clear()
     console.log("===============================================================")
     console.log("----------VERIFICAR SE AS MEDIDAS FORMAM UM TRIÂNGULO----------")
@@ -33,5 +33,3 @@ function triangulo(rl, exibirMenu) {
         })
     })
 }
-
-export default triangulo;

@@ -1,4 +1,4 @@
-function pesoAlturaSex(rl, exibirMenu) {
+export function pesoAlturaSex(rl, exibirMenu) {
     console.clear();
     console.log("=======================================================================")
     console.log("----------DESCUBRA SE SEU PESO É IDEAL COM BASE NO SEU GÊNERO----------")
@@ -27,5 +27,3 @@ function pesoAlturaSex(rl, exibirMenu) {
         })
     })
 }
-
-export default pesoAlturaSex;

@@ -1,4 +1,4 @@
-function MediaDoAluno2(rl, exibirMenu) {
+export function MediaDoAluno2(rl, exibirMenu) {
     console.clear();
     console.log("=========================================================================")
     console.log("----------DESCUBRA QUAL DEVE SER A SUA SEGUNDA NOTA PARA PASSAR----------")
@@ -17,4 +17,3 @@ function MediaDoAluno2(rl, exibirMenu) {
 
     })
 }
-export default MediaDoAluno2;

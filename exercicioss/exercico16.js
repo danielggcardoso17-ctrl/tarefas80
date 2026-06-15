@@ -1,4 +1,4 @@
-function trigonometria(rl, exibirMenu) {
+export function trigonometria(rl, exibirMenu) {
     console.clear()
     console.log("====================================================================")
     console.log("----------CALCULAR AS FUNÇÕES TRIGONOMÉTRICAS DE UM ÂNGULO----------")
@@ -23,5 +23,3 @@ function trigonometria(rl, exibirMenu) {
         })
     })
 }
-
-export default trigonometria

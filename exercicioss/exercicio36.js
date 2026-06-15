@@ -1,4 +1,4 @@
-function ex36(rl, exibirMenu) {
+export function ex36(rl, exibirMenu) {
     console.clear();
     console.log("====================================================")
     console.log("-----------TABUADA DE UM VALOR QUALQUER-------------")
@@ -21,5 +21,3 @@ function ex36(rl, exibirMenu) {
         })
     })
 }
-
-export default ex36;

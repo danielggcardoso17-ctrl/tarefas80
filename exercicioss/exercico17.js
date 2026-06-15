@@ -1,4 +1,4 @@
-function potenciacao(rl, exibirMenu) {
+export function potenciacao(rl, exibirMenu) {
     console.clear()
     console.log("==================================")
     console.log("----------elevar o X a Y----------")
@@ -20,5 +20,3 @@ function potenciacao(rl, exibirMenu) {
         })
     })
 }
-
-export default potenciacao;

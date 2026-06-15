@@ -1,4 +1,4 @@
-function milhasMaEmMetros(rl, exibirMenu) {
+export function milhasMaEmMetros(rl, exibirMenu) {
     console.clear();
     console.log("=========================================================================");
     console.log("--------BEM VINDO AO CONVERSOR DE MILHAS MARÍTIMAS PARA QUILÔMETROS------");
@@ -18,5 +18,3 @@ function milhasMaEmMetros(rl, exibirMenu) {
         })
     })
 }
-
-export default milhasMaEmMetros;

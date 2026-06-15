@@ -1,4 +1,4 @@
-function areaTriangulo(rl, exibirMenu) {
+export function areaTriangulo(rl, exibirMenu) {
     console.clear();
     console.log("==============================================================================");
     console.log("--------BEM VINDO A CALCULADORA DA ÁREA DO TRIÂNGULO-------");
@@ -20,5 +20,3 @@ function areaTriangulo(rl, exibirMenu) {
         })
     })
 }
-
-export default areaTriangulo;
