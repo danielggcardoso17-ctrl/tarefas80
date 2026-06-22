@@ -1,19 +1,22 @@
-const pergunta = (rl, texto) => new Promise((resolve) => rl.question(texto, resolve));
+import { pergunta } from "../functions/pergunta.js";
 
 export async function ex34(rl, exibirMenu) {
-    console.clear();
-    console.log("===========================================")
-    console.log("-----------VALIDAÇÃO DE GÊNERO-------------")
-    console.log("===========================================")
+  console.clear();
+  console.log("===========================================");
+  console.log("-----------VALIDAÇÃO DE GÊNERO-------------");
+  console.log("===========================================");
 
-    let genero;
+  let genero;
 
-    do {
-        genero = (await pergunta(rl, "Digite seu gênero (F ou M): ")).toUpperCase().trim();
-        if (genero !== "F" && genero !== "M") console.log("Entrada inválida! Digite apenas F ou M.");
-    } while (genero !== "F" && genero !== "M");
+  do {
+    genero = (await pergunta(rl, "Digite seu gênero (F ou M): "))
+      .toUpperCase()
+      .trim();
+    if (genero !== "F" && genero !== "M")
+      console.log("Entrada inválida! Digite apenas F ou M.");
+  } while (genero !== "F" && genero !== "M");
 
-    console.log(`Gênero registrado: ${genero}`);
-    await pergunta(rl, "Pressione ENTER para voltar ao menu...");
-    exibirMenu();
+  console.log(`Gênero registrado: ${genero}`);
+  await pergunta(rl, "Pressione ENTER para voltar ao menu...");
+  exibirMenu();
 }

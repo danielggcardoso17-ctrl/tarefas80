@@ -1,23 +1,24 @@
-const pergunta = (rl, texto) => new Promise((resolve) => rl.question(texto, resolve));
+import { pergunta } from "../functions/pergunta.js";
 
 export async function ex48(rl, exibirMenu) {
-    console.clear()
+  console.clear();
 
-    let x = parseFloat(await pergunta(rl, "Digite um número para ver seu fatorial: "))
+  let x = parseFloat(
+    await pergunta(rl, "Digite um número para ver seu fatorial: "),
+  );
 
-    while (x < 0 || isNaN(x)) {
-        console.log("valor inválido...")
-        x = parseFloat(await pergunta(rl, "Digite um número válido: "))
-    }
+  while (x < 0 || isNaN(x)) {
+    console.log("valor inválido...");
+    x = parseFloat(await pergunta(rl, "Digite um número válido: "));
+  }
 
-    let fatorial = 1;
-    for (let i = 1; i <= x; i++) {
-        fatorial *= i;
-    }
+  let fatorial = 1;
+  for (let i = 1; i <= x; i++) {
+    fatorial *= i;
+  }
 
-    console.log(`${x}! é ${fatorial}`)
+  console.log(`${x}! é ${fatorial}`);
 
-    await pergunta(rl, "Pressione ENTER para voltar ao menu...")
-    exibirMenu();
-
+  await pergunta(rl, "Pressione ENTER para voltar ao menu...");
+  exibirMenu();
 }

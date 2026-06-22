@@ -59,6 +59,9 @@ import { ex57 } from "./exercicioss/exercicio57.js";
 import { ex58 } from "./exercicioss/exercicio58.js";
 import { ex59 } from "./exercicioss/exercicio59.js";
 import { ex60 } from "./exercicioss/exercicio60.js";
+import { ex64 } from "./exercicioss/exercicio64.js";
+import { ex77 } from "./exercicioss/exercicio77.js";
+import { ex78 } from "./exercicioss/exercicio78.js";
 
 const rl = readline.createInterface({
   input: process.stdin,
@@ -142,6 +145,9 @@ const exercicios = {
   58: { nome: "exercicio 58", fn: ex58 },
   59: { nome: "exercicio 59", fn: ex59 },
   60: { nome: "exercicio 60", fn: ex60 },
+  64: { nome: "exercicio 64", fn: ex64 },
+  77: { nome: "exercicio 77", fn: ex77 },
+  78: { nome: "exercicio 78", fn: ex78 },
 };
 
 function exibirMenu() {
@@ -209,6 +215,9 @@ function exibirMenu() {
   console.log("58. Exercício 58");
   console.log("59. Exercício 59");
   console.log("60. Exercício 60");
+  console.log("64. Exercício 64");
+  console.log("77. Exercício 77");
+  console.log("78. Exercício 78");
 
   rl.question("Escolha uma opção (1-80): ", (opcao) => {
     const suaEscolha = opcao.trim();
